@@ -1,0 +1,11 @@
+{
+    "ok":  true,
+    "run_dir":  "E:\\projekty\\unity\\nowe\\archery vr\\pet-runs\\paczka\\run",
+    "spritesheet":  "E:\\projekty\\unity\\nowe\\archery vr\\pet-runs\\paczka\\run\\final\\spritesheet.webp",
+    "validation":  "E:\\projekty\\unity\\nowe\\archery vr\\pet-runs\\paczka\\run\\final\\validation.json",
+    "contact_sheet":  "E:\\projekty\\unity\\nowe\\archery vr\\pet-runs\\paczka\\run\\qa\\contact-sheet.png",
+    "review":  "E:\\projekty\\unity\\nowe\\archery vr\\pet-runs\\paczka\\run\\qa\\review.json",
+    "package":  "C:\\Users\\milos\\.codex\\pets\\paczka",
+    "visual_qa":  "pass",
+    "qa_note":  "Contact sheet reviewed after repairing running-left; rows preserve Paczka identity and deterministic validation passed."
+}
